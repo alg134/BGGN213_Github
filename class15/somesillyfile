@@ -1,0 +1,5 @@
+nano: a very basic text editor 
+pwd: print working directory 
+ls: list files and directories 
+cd: change directory 
+rm: remove(i.e. delete)

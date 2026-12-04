@@ -1,0 +1,40 @@
+---
+title: 'Lab 17: Population Scale Analysis'
+author: "Alexis Guzman"
+date: "2026-11-30"
+output: pdf_document
+---
+
+```{r}
+population <- read.table("https://bioboot.github.io/bggn213_S19/class-material/rs8067378_ENSG00000172057.6.txt", header = TRUE)
+head(population)
+```
+
+```{r}
+summary(population)
+
+#Sample size of each genotype
+table(population$geno)
+
+#Median expression level of each genotype
+inds2 <- population$geno == "A/A"
+summary(population[inds2,])
+
+inds3 <- population$geno == "A/G"
+summary(population[inds3,])
+
+inds <- population$geno == "G/G"
+summary(population[inds,])
+```
+```{r}
+#Boxplot
+boxplot(exp ~ geno, data = population, notch = TRUE)
+```
+> Q. What could you infer from the relative expression value between A/A and G/G displayed in this plot?
+A: Based off this boxplot, I can infer that A/A expression levels are slightly higher compared to A/G. A/G seems to be the intermediate genotype. 
+
+> Q. Does the SNP effect the expression of ORMDL3? 
+A: The SNP does seem to slightly affect expression of ORMDL3 but I think a test for statistical significance is needed. I also think it might affect different populations differently. It seems like Latinx populations are more affected by this particular SNP compared to other ethnic populations.  
+
+
+
