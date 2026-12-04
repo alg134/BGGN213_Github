@@ -1,0 +1,85 @@
+---
+title: "class9: Part 2, Comparative Structure Analysis"
+author: "Alexis Guzman"
+format: html
+---
+
+## Background 
+
+Here we'll perform PCA of protein structural data from the PDB. 
+
+## Setup 
+
+Load up the packages we'll use
+
+```{r, message=F}
+library(bio3d)
+library(ggplot2)
+library(msa)
+```
+
+## Getting a Sequence 
+
+We'll start with a single sequence ID 
+
+```{r}
+id <- "1ake_A"
+```
+
+```{r}
+aa <- get.seq(id)
+```
+
+```{r, eval=FALSE}
+# Blast or hmmer search
+#b <- blast.pdb(aa)
+#hits <- plot(b)
+```
+
+```{r}
+hits <- NULL
+hits$pdb.id <- c('1AKE_A','6S36_A','6RZE_A','3HPR_A','1E4V_A','5EJE_A','1E4Y_A','3X2S_A','6HAP_A','6HAM_A','4K46_A','3GMT_A','4PZL_A')
+```
+
+```{r}
+files <- get.pdb(hits$pdb.id, path="pdbs", split=TRUE, gzip=TRUE)
+```
+
+```{r}
+pdbs <- pdbaln(files, fit = TRUE, exefile="msa")
+```
+
+```{r}
+library(bio3dview)
+
+view.pdbs(pdbs)
+```
+
+```{r}
+# Perform PCA
+pc.xray <- pca(pdbs)
+plot(pc.xray)
+```
+
+```{r}
+# Calculate RMSD
+rd <- rmsd(pdbs)
+
+# Structure-based clustering
+hc.rd <- hclust(dist(rd))
+grps.rd <- cutree(hc.rd, k=3)
+
+plot(pc.xray, 1:2, col="grey50", bg=grps.rd, pch=21, cex=1)
+```
+
+```{r}
+view.pca(pc.xray)
+```
+
+Write a wee movie (called a trajectory) for viewing in Mol-star
+
+```{r}
+mktrj(pc.xray, file="pca_result.pdb")
+```
+
+
