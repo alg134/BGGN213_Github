@@ -1,5 +1,6 @@
 # Alexis' Portfolio
-My classwork from [BGGN213](https://bioboot.github.io/bggn213_F26/) at UC San Diego. 
+My classwork from [BGGN213](https://bioboot.github.io/bggn213_F26/) at UC San Diego. <img width="1402" height="1122" alt="Pixel Fruit Fly Researcher at Work" src="https://github.com/user-attachments/assets/47106061-a77c-47a1-b84c-91d434741405" />
+
 
 ## Content
 
