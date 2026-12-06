@@ -1,4 +1,11 @@
-.Rproj.user
-.Rhistory
-.RData
-.Ruserdata
+# Ignore everything in the folder by default
+*
+
+# Allow subdirectories to be scanned (needed if .md files are in folders)
+!*/
+
+# Allow ONLY Markdown files, .gitignore, and plot image folders
+!.gitignore
+!*.md
+!*_files/
+!*_files/**

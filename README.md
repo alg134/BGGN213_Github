@@ -3,33 +3,27 @@ My classwork from [BGGN213](https://bioboot.github.io/bggn213_F26/) at UC San Di
 
 ## Content
 
-Class1: [Welcome to Bioinformatics](Class1/lab01.pdf/)
+Class5: [Data viz with ggplot](Class5/CLASS5Q_files/CLASS5Q.md/)
 
-Class2: [Sequence alignment fundamentals, algorithms and applications](Class2/lab02.pdf/)
+Class6: [R Functions, CRAN and Bioconductor](Class6/class6_files/class6.md/)
 
-Class3: [Advanced sequence alignment and database searching](Class3/lab03.pdf/)
+Class7: [Machine Learning: Part 1](Class7/class07.md/)
 
-Class4: [Bioinformatics data analysis with R](Class4/lab4.pdf/)
+Class8: [Unsupervised learning mini-project](Class8/lab8.md/)
 
-Class5: [Data viz with ggplot](Class5/CLASS5Q_files/CLASS5Q.pdf/)
+Class9: [Structural Bioinformatics (pt1)](Class9/class9.md/)
 
-Class6: [R Functions, CRAN and Bioconductor](Class6/class6_files/class6.pdf/)
+Class10: [Halloween Candy Mini-Project](Class10/lab10halloweencandy.md/)
 
-Class7: [Machine Learning: Part 1](Class7/class07.pdf/)
+Class11: [AlphaFold and Structural Prediction (pt2)](Class11/class11.md/)
 
-Class8: [Unsupervised learning mini-project](Class8/lab8.pdf/)
+Class12: [Transcriptomics, RNA-Seq analysis, and the interpretation of gene lists](Class12/class12.md/)
 
-Class9: [Structural Bioinformatics (pt1)](Class9/class9.pdf/)
+Class15: [Essential UNIX for bioinformatics](Class15/class15.md/)
 
-Class10: [Halloween Candy Mini-Project](Class10/lab10halloweencandy.pdf/)
+Class 17:[Genome informatics](Class17/Lab17.md/)
 
-Class11: [AlphaFold and Structural Prediction (pt2)](Class11/class11.pdf/)
-
-Class12: [Transcriptomics, RNA-Seq analysis, and the interpretation of gene lists](Class12/class12.pdf/)
-
-Class15: [Essential UNIX for bioinformatics](Class15/class15.pdf/)
-
-Class19: [Investigating pertussis resurgence mini project](Class19/Lab19.pdf)
+Class19: [Investigating pertussis resurgence mini project](Class19/Lab19.md/)
 
 
 
