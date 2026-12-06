@@ -29,7 +29,7 @@ Class12: [Transcriptomics, RNA-Seq analysis, and the interpretation of gene list
 
 Class15: [Essential UNIX for bioinformatics](Class15/class15.pdf/)
 
-Class19: [vestigating pertussis resurgence mini project](Class19/Lab19.qmd/)
+Class19: [vestigating pertussis resurgence mini project](Class19/Lab19.pdf/)
 
 
 
