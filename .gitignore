@@ -1,11 +1,14 @@
-# Ignore everything in the folder by default
+# Ignore everything by default
 *
 
-# Allow subdirectories to be scanned (needed if .md files are in folders)
+# Allow subdirectories to be scanned
 !*/
 
-# Allow ONLY Markdown files, .gitignore, and plot image folders
+# Allow Markdown files, .gitignore, and nested plot folders/images
 !.gitignore
 !*.md
-!*_files/
-!*_files/**
+!**/*_files/
+!**/*_files/**
+!*.png
+!*.jpg
+!*.jpeg
